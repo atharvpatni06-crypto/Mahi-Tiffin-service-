@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#7b241c">
+<title>Mahi Tiffin Service | Pure Veg Homemade Food</title>
+<style>
+:root{--red:#7b241c;--gold:#e0a12b;--cream:#fff8eb;--ink:#30221c;--green:#496b3b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--cream);color:var(--ink)}
+header{background:var(--red);color:white;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;gap:16px;position:sticky;top:0;z-index:5}
+.logo{font-weight:900;font-size:1.3rem} .logo span{color:#ffd783}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:700}
+.hero{padding:65px 6%;background:linear-gradient(110deg,#4c1d18ed,#7b241cdd);color:white;display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center}
+.kicker{color:#ffd783;text-transform:uppercase;letter-spacing:2px;font-weight:800;font-size:.8rem}.hero h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.04;margin:14px 0}.hero p{font-size:1.1rem;line-height:1.7;color:#ffefe0}
+.hero-art{min-height:260px;border:1px solid #ffffff50;border-radius:26px;background:radial-gradient(circle,#f4c66b 0 12%,#bd632e 13% 28%,#f6e1ae 29% 34%,#54713e 35% 44%,#f6e1ae 45% 50%,#a94327 51% 60%,#4c1d18 61%);display:grid;place-items:center}.plate{font-size:6rem;filter:drop-shadow(0 8px 8px #35100c88)}
+.btn{display:inline-block;border:0;border-radius:999px;padding:13px 21px;font-weight:800;text-decoration:none;cursor:pointer;background:var(--gold);color:#321b10;margin:8px 8px 0 0}.btn.secondary{background:white;color:var(--red)}
+section{padding:55px 6%}.section-head{text-align:center;max-width:720px;margin:0 auto 28px}.section-head h2{font-size:2rem;margin:0 0 9px;color:var(--red)}.section-head p{color:#725f52;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #f0dfc9;border-radius:20px;padding:22px;box-shadow:0 8px 24px #6b35100b}.food-icon{font-size:2.3rem}.card h3{margin:8px 0;color:var(--red)}.card p{color:#725f52;line-height:1.7;margin-bottom:0}.band{background:#f3e4c9}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;border-radius:18px;background:white}.number{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:white;font-weight:900}
+form{max-width:720px;margin:auto;background:white;padding:25px;border-radius:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-size:.9rem;font-weight:750;color:#5a3429}input,select,textarea{width:100%;padding:12px;border:1px solid #ddcbb7;border-radius:10px;margin-top:6px;font:inherit;background:#fffdf9}textarea{min-height:85px}.full{grid-column:1/-1}.note{font-size:.82rem;color:#7a675b;line-height:1.5}
+a{color:var(--red)}footer{background:#321b17;color:#fcebd5;text-align:center;padding:28px 6%;line-height:1.7}footer a{color:#ffd783}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}nav{gap:13px}.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:190px}.cards,.steps{grid-template-columns:1fr}form{grid-template-columns:1fr}.full{grid-column:auto}section{padding:42px 5%}}
+</style></head>
+<body>
+<header><div class="logo">🍱 MAHI <span>TIFFIN SERVICE</span></div><nav><a href="#menu">Menu</a><a href="#plans">Monthly Plans</a><a href="#guidelines">Delivery</a><a href="#order">Order</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero"><div><div class="kicker">Made with love • Served with hygiene</div><h1>Fresh, delicious<br>& affordable!</h1><p>Pure vegetarian homemade food with the comfort of ghar ka swaad. Serving Ghaziabad / Ramnagar.</p><a class="btn" href="#order">Order now</a><a class="btn secondary" href="#menu">View menu</a></div><div class="hero-art"><div class="plate">🍛</div></div></section>
+
+<section id="menu"><div class="section-head"><h2>Our Menu</h2><p>Fresh, delicious and affordable pure-veg meals and quick bites.</p></div>
+<div class="cards">
+<article class="card"><div class="food-icon">🍛</div><h3>Daily Specials</h3><p>Sabzi, Dal, 4 Roti & Rice — <strong>₹70</strong><br>Khichdi — <strong>₹60</strong><br>Daliya — <strong>₹60</strong></p></article>
+<article class="card"><div class="food-icon">🍜</div><h3>Noodles</h3><p>Maggie Classic — <strong>₹60</strong><br>Maggie Butter — <strong>₹70</strong><br>Maggie Cheese — <strong>₹80</strong></p></article>
+<article class="card"><div class="food-icon">🥪</div><h3>Quick Bites</h3><p>Red Sauce Pasta — <strong>₹100</strong><br>Sandwich Classic — <strong>₹70</strong><br>Veg Burger — <strong>₹60</strong><br>Cheesy Sandwich — <strong>₹100</strong><br>Cheese Burger — <strong>₹80</strong></p></article>
+</div></section>
+
+<section id="plans" class="band"><div class="section-head"><h2>Monthly Tiffin Plans</h2><p>Choose the meal plan that suits your daily routine.</p></div><div class="cards">
+<article class="card"><div class="food-icon">🍱</div><h3>Monthly Plan A</h3><p>2 Meals / Day<br><strong style="font-size:1.9rem;color:#7b241c">₹3,900</strong><br>Per month</p></article>
+<article class="card"><div class="food-icon">🥗</div><h3>Monthly Plan B</h3><p>1 Meal / Day<br><strong style="font-size:1.9rem;color:#7b241c">₹2,000</strong><br>Per month</p></article>
+<article class="card"><div class="food-icon">🍽️</div><h3>Daily Orders</h3><p>Order individual dishes and quick bites from our menu. Please contact us to place your order.</p></article>
+</div></section>
+
+<section id="guidelines"><div class="section-head"><h2>Order Guidelines</h2><p>A few simple things to know before ordering.</p></div><div class="cards">
+<article class="card"><div class="food-icon">⏰</div><h3>Order in Advance</h3><p>Please place your order at least <strong>1 hour before</strong>.</p></article>
+<article class="card"><div class="food-icon">🛵</div><h3>Delivery</h3><p>Free delivery on orders above <strong>₹159</strong>. Extra delivery charge applies beyond 2 kilometres.</p></article>
+<article class="card"><div class="food-icon">🎉</div><h3>Limited-Time Offer</h3><p>First 20 orders: free delivery + 10% discount! Food can also be booked for small parties like kitty parties.</p></article>
+</div></section>
+
+<section class="band"><div class="section-head"><h2>How to Order</h2><p>Send your order details and we will confirm availability and delivery.</p></div><div class="steps">
+<div class="step"><div class="number">1</div><h3>Choose your food</h3><p>Select items or a monthly plan.</p></div><div class="step"><div class="number">2</div><h3>Send your request</h3><p>Fill the order form and continue to WhatsApp.</p></div><div class="step"><div class="number">3</div><h3>Get confirmation</h3><p>Your order is confirmed after we reply.</p></div>
+</div></section>
+
+<section id="order"><div class="section-head"><h2>Place Your Order</h2><p>Complete this form to send your order directly to Mahi Tiffin Service on WhatsApp.</p></div>
+<form id="orderForm">
+<div><label for="customer">Your name</label><input id="customer" required placeholder="Your name"></div>
+<div><label for="phone">Your phone number</label><input id="phone" required inputmode="tel" placeholder="Contact number"></div>
+<div><label for="plan">Order type</label><select id="plan"><option>Daily order</option><option>Monthly Plan A - 2 meals/day - ₹3900</option><option>Monthly Plan B - 1 meal/day - ₹2000</option></select></div>
+<div><label for="meal">Meal preference</label><select id="meal"><option>Lunch</option><option>Dinner</option><option>Lunch and dinner</option><option>Quick bites / snacks</option></select></div>
+<div><label for="qty">Quantity</label><input id="qty" type="number" min="1" value="1"></div>
+<div><label for="date">Start date</label><input id="date" type="date"></div>
+<div class="full"><label for="items">Items you want</label><textarea id="items" placeholder="Example: Sabzi, Dal, 4 Roti, Rice"></textarea></div>
+<div class="full"><label for="address">Delivery address</label><textarea id="address" required placeholder="House / street / landmark / area in Ghaziabad or Ramnagar"></textarea></div>
+<div class="full"><label for="notes">Any notes (optional)</label><textarea id="notes" placeholder="Food preferences or instructions"></textarea></div>
+<div class="full"><button class="btn" type="submit">Send order on WhatsApp</button><p class="note">Your order is not confirmed until Mahi Tiffin Service replies. Online payment can be added once a payment link or UPI details are provided.</p></div>
+</form></section>
+
+<section id="contact"><div class="section-head"><h2>Connect with Us</h2><p>Serving Ghaziabad / Ramnagar<br><strong>Call / WhatsApp:</strong><br><a href="tel:+917982771233">+91 79827 71233</a><br><a href="tel:+918383878549">83838 78549</a><br><strong>Instagram:</strong> <a href="https://instagram.com/MahiTiffinService" target="_blank" rel="noopener">@MahiTiffinService</a></p></div></section>
+</main>
+<footer>🍱 <strong>MAHI TIFFIN SERVICE</strong><br>Made with Love, Served with Hygiene!<br>100% Pure Veg • Ghaziabad / Ramnagar<br>Call / WhatsApp: +91 79827 71233 | 83838 78549</footer>
+<script>
+const WHATSAPP_NUMBER = "917982771233";
+document.getElementById('orderForm').addEventListener('submit', function(e){
+ e.preventDefault(); const v=id=>document.getElementById(id).value.trim();
+ const lines=["Hello Mahi Tiffin Service! I would like to place an order.","Name: "+v('customer'),"My phone: "+v('phone'),"Order type: "+v('plan'),"Meal: "+v('meal'),"Quantity: "+v('qty'),"Start date: "+(v('date')||"To confirm"),"Items: "+(v('items')||"Please suggest"),"Address: "+v('address'),"Notes: "+(v('notes')||"None")];
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(lines.join("\\n")),"_blank");
+});
+</script></body></html>
