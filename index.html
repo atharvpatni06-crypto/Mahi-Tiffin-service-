@@ -1,104 +1,307 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#7b241c">
-<title>Mahi Tiffin Service | Pure Veg Homemade Food</title>
-<style>
-:root{--red:#7b241c;--red2:#a93226;--cream:#fff8eb;--gold:#e0a12b;--ink:#30221c;--green:#496b3b}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--cream);color:var(--ink)}
-header{background:var(--red);color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;gap:16px;position:sticky;top:0;z-index:5;box-shadow:0 3px 15px #0002}
-.logo{font-weight:900;font-size:1.35rem;letter-spacing:.3px}.logo span{color:#ffd783}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-weight:650;font-size:.95rem}
-.hero{padding:72px 6% 65px;background:linear-gradient(110deg,#4c1d18ed,#7b241cdd),radial-gradient(circle at 80% 30%,#e4a83c,transparent 35%);color:#fff;display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
-.kicker{color:#ffd783;text-transform:uppercase;letter-spacing:2px;font-weight:800;font-size:.8rem}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.03;margin:14px 0}.hero p{font-size:1.12rem;line-height:1.7;max-width:590px;color:#ffefe0}
-.hero-art{min-height:280px;border:1px solid #ffffff50;border-radius:28px;background:radial-gradient(circle at 50% 40%,#f4c66b 0 10%,#bd632e 11% 24%,#f6e1ae 25% 29%,#54713e 30% 38%,#f6e1ae 39% 44%,#a94327 45% 55%,#4c1d18 56%);display:grid;place-items:center;box-shadow:0 18px 45px #240b0870}
-.plate{font-size:6rem;filter:drop-shadow(0 8px 8px #35100c88)}
-.btn{display:inline-block;border:0;border-radius:999px;padding:13px 21px;font-weight:800;text-decoration:none;cursor:pointer;background:var(--gold);color:#321b10;margin:8px 8px 0 0}.btn.secondary{background:#fff;color:var(--red)}
-section{padding:58px 6%}.section-head{text-align:center;max-width:720px;margin:0 auto 30px}.section-head h2{font-size:2rem;margin:0 0 9px;color:var(--red)}.section-head p{color:#725f52;line-height:1.6}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid #f0dfc9;border-radius:20px;padding:23px;box-shadow:0 8px 24px #6b35100b}.food-icon{font-size:2.4rem}.card h3{margin:8px 0;color:var(--red)}.card p{color:#725f52;line-height:1.55;margin-bottom:0}
-.band{background:#f3e4c9}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;border-radius:18px;background:#fff}.number{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-weight:900}
-form{max-width:720px;margin:auto;background:#fff;padding:25px;border-radius:22px;box-shadow:0 10px 30px #5b2b1012;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-label{font-size:.9rem;font-weight:750;color:#5a3429}input,select,textarea{width:100%;padding:12px;border:1px solid #ddcbb7;border-radius:10px;margin-top:6px;font:inherit;background:#fffdf9}textarea{min-height:90px;resize:vertical}.full{grid-column:1/-1}.note{font-size:.82rem;color:#7a675b;line-height:1.5}
-footer{background:#321b17;color:#fcebd5;text-align:center;padding:28px 6%;line-height:1.7}.tag{display:inline-block;background:#e9f0e3;color:#38552e;padding:6px 11px;border-radius:30px;font-weight:800;font-size:.82rem}
-@media(max-width:760px){header{align-items:flex-start;flex-direction:column}nav{gap:13px}.hero{grid-template-columns:1fr;padding-top:50px}.hero-art{min-height:210px}.cards,.steps{grid-template-columns:1fr}form{grid-template-columns:1fr}.full{grid-column:auto}section{padding:45px 5%}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahi Tiffin Service | Fresh, Delicious & Affordable</title>
+  <style>
+    :root {
+      --primary: #d9534f;
+      --primary-dark: #b52b27;
+      --accent: #f59e0b;
+      --bg: #fffdf9;
+      --band: #fff5e6;
+      --text: #2d241e;
+      --muted: #6b5e55;
+      --card-bg: #ffffff;
+      --border: #f0e2d0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: linear-gradient(135deg, #c0392b, #e67e22);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 0.3rem; }
+    header p.tagline { font-size: 1.05rem; opacity: 0.95; margin-bottom: 1rem; }
+    .offer-banner {
+      background: #fef08a;
+      color: #78350f;
+      font-weight: 700;
+      padding: 0.65rem 1rem;
+      text-align: center;
+      font-size: 0.92rem;
+      border-bottom: 1px solid #fde047;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: #fff;
+      color: #c0392b;
+      font-weight: 700;
+      padding: 0.7rem 1.4rem;
+      border-radius: 999px;
+      text-decoration: none;
+      margin-top: 0.5rem;
+    }
+    section { padding: 2.5rem 1rem; max-width: 960px; margin: 0 auto; }
+    .band { background: var(--band); max-width: 100%; }
+    .band > * { max-width: 960px; margin-left: auto; margin-right: auto; }
+    .section-head { text-align: center; margin-bottom: 1.75rem; }
+    .section-head h2 { font-size: 1.6rem; color: var(--primary-dark); margin-bottom: 0.3rem; }
+    .section-head p { color: var(--muted); font-size: 0.95rem; }
+    .menu-category { margin-top: 1.75rem; margin-bottom: 0.85rem; font-size: 1.2rem; color: #b45309; border-bottom: 2px solid var(--border); padding-bottom: 0.3rem; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h3 { font-size: 1.08rem; margin-bottom: 0.35rem; }
+    .card p { font-size: 0.9rem; color: var(--muted); }
+    .price {
+      display: inline-block;
+      margin-top: 0.75rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      font-size: 1.05rem;
+    }
+    .plan-card {
+      border: 2px solid #f59e0b;
+      background: #fffbeb;
+    }
+    .guidelines {
+      background: #fff;
+      border: 1px dashed #d97706;
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-top: 1.5rem;
+    }
+    .guidelines ul { padding-left: 1.25rem; color: var(--text); font-size: 0.95rem; }
+    .guidelines li { margin-bottom: 0.4rem; }
+    form {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    form div { display: flex; flex-direction: column; }
+    form div.full { grid-column: 1 / -1; }
+    label { font-weight: 600; font-size: 0.9rem; margin-bottom: 0.3rem; }
+    input, select, textarea {
+      padding: 0.65rem;
+      border: 1px solid #d6c7b8;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+    textarea { min-height: 75px; resize: vertical; }
+    .btn {
+      background: #25d366;
+      color: #fff;
+      border: none;
+      padding: 0.85rem;
+      font-size: 1rem;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .btn:hover { background: #1ebe5d; }
+    .note { font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; text-align: center; }
+    footer {
+      background: #2d241e;
+      color: #f5ebe0;
+      text-align: center;
+      padding: 1.75rem 1rem;
+      font-size: 0.92rem;
+    }
+    footer small { display: block; margin-top: 0.5rem; color: #cbbba8; }
+  </style>
 </head>
 <body>
-<header>
-  <div class="logo">🍱 MAHI <span>TIFFIN SERVICE</span></div>
-  <nav><a href="#menu">Our Food</a><a href="#plans">Plans</a><a href="#order">Order</a><a href="#contact">Contact</a></nav>
-</header>
-<main>
-<section class="hero">
-  <div>
-    <div class="kicker">Ghar jaisa swaad • Pure vegetarian</div>
-    <h1>Roz ka khana,<br>ghar ke pyaar ke saath.</h1>
-    <p>Fresh, homestyle vegetarian meals made with care. Tiffin service for Ghaziabad / Ramnagar. Simple food, honest taste and convenient delivery.</p>
-    <a class="btn" href="#order">Order a tiffin</a><a class="btn secondary" href="#menu">Explore menu</a>
-    <p><span class="tag">100% Pure Veg</span></p>
+
+  <div class="offer-banner">
+    🎉 Limited Time Offer: First 20 orders get FREE delivery + 10% discount!
   </div>
-  <div class="hero-art" aria-label="Illustration of an Indian thali"><div class="plate">🍛</div></div>
-</section>
 
-<section id="menu">
-  <div class="section-head"><h2>Swadisht ghar ka khana</h2><p>Sample menu — replace these dishes with your actual daily menu and prices.</p></div>
-  <div class="cards">
-    <article class="card"><div class="food-icon">🫓</div><h3>Daily Roti-Sabzi</h3><p>Fresh rotis with seasonal sabzi, made fresh for your meal.</p></article>
-    <article class="card"><div class="food-icon">🍚</div><h3>Dal-Chawal Combo</h3><p>Comforting dal, steamed rice and a homestyle side.</p></article>
-    <article class="card"><div class="food-icon">🥗</div><h3>Complete Veg Thali</h3><p>A satisfying meal with roti, sabzi, dal, rice and salad (as available).</p></article>
-  </div>
-</section>
+  <header>
+    <h1>🍱 Mahi Tiffin Service</h1>
+    <p class="tagline">Made with Love, Served with Hygiene! • Fresh, Delicious & Affordable</p>
+    <a href="#order" class="cta-btn">Order Now on WhatsApp</a>
+  </header>
 
-<section id="plans" class="band">
-  <div class="section-head"><h2>Choose your tiffin plan</h2><p>Flexible options for everyday meals. Confirm availability and pricing with us.</p></div>
-  <div class="cards">
-    <article class="card"><span class="food-icon">☀️</span><h3>Daily Tiffin</h3><p>Order a meal whenever you need a fresh, home-style lunch or dinner.</p></article>
-    <article class="card"><span class="food-icon">📅</span><h3>Weekly Plan</h3><p>Plan your meals for the week and make everyday eating easier.</p></article>
-    <article class="card"><span class="food-icon">🗓️</span><h3>Monthly Plan</h3><p>A convenient regular tiffin option. Ask us about the menu and subscription price.</p></article>
-  </div>
-</section>
+  <main>
+    <section id="menu">
+      <div class="section-head">
+        <h2>Our Menu</h2>
+        <p>Pure vegetarian home-style meals, quick bites & snacks</p>
+      </div>
 
-<section>
-  <div class="section-head"><h2>How ordering works</h2><p>Choose your meal and send your request. We'll confirm availability, delivery and payment.</p></div>
-  <div class="steps">
-    <div class="step"><div class="number">1</div><h3>Choose your meal</h3><p>Pick a daily, weekly or monthly tiffin plan.</p></div>
-    <div class="step"><div class="number">2</div><h3>Send your order</h3><p>Submit the form to prepare a WhatsApp order message.</p></div>
-    <div class="step"><div class="number">3</div><h3>Get confirmation</h3><p>We'll confirm your order, delivery details and payment method.</p></div>
-  </div>
-</section>
+      <h3 class="menu-category">⭐ Daily Specials</h3>
+      <div class="cards">
+        <article class="card">
+          <div>
+            <h3>Complete Veg Thali</h3>
+            <p>Sabzi, Dal, 4 Roti, and Rice.</p>
+          </div>
+          <span class="price">₹70</span>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Khichdi</h3>
+            <p>Light, comforting homestyle khichdi.</p>
+          </div>
+          <span class="price">₹60</span>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Daliya</h3>
+            <p>Healthy, freshly prepared broken wheat porridge.</p>
+          </div>
+          <span class="price">₹60</span>
+        </article>
+      </div>
 
-<section id="order" class="band">
-  <div class="section-head"><h2>Place your order</h2><p>Fill this in and continue to WhatsApp. Your order is not confirmed until we reply.</p></div>
-  <form id="orderForm">
-    <div><label for="customer">Your name</label><input id="customer" required placeholder="Enter your name"></div>
-    <div><label for="phone">Your phone number</label><input id="phone" required inputmode="tel" placeholder="Your contact number"></div>
-    <div><label for="plan">Tiffin plan</label><select id="plan"><option>Daily</option><option>Weekly</option><option>Monthly</option></select></div>
-    <div><label for="meal">Meal preference</label><select id="meal"><option>Lunch</option><option>Dinner</option><option>Lunch and dinner</option></select></div>
-    <div><label for="qty">Number of tiffins</label><input id="qty" type="number" min="1" value="1"></div>
-    <div><label for="date">Start date</label><input id="date" type="date"></div>
-    <div class="full"><label for="address">Delivery address in Ghaziabad / Ramnagar</label><textarea id="address" required placeholder="House / street / landmark / area"></textarea></div>
-    <div class="full"><label for="notes">Food notes (optional)</label><textarea id="notes" placeholder="Any preferences or instructions"></textarea></div>
-    <div class="full"><button class="btn" type="submit">Continue to WhatsApp</button><p class="note">WhatsApp ordering needs the owner's number to be added in the website settings. Online payment also needs your chosen payment link or provider.</p></div>
-  </form>
-</section>
+      <h3 class="menu-category">🍜 Noodles</h3>
+      <div class="cards">
+        <article class="card">
+          <div>
+            <h3>Maggie Classic</h3>
+            <p>Hot and flavorful classic masala Maggie.</p>
+          </div>
+          <span class="price">₹60</span>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Maggie Butter</h3>
+            <p>Classic Maggie tossed with rich butter.</p>
+          </div>
+          <span class="price">₹70</span>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Maggie Cheese</h3>
+            <p>Loaded with melted cheese.</p>
+          </div>
+          <span class="price">₹80</span>
+        </article>
+      </div>
 
-<section id="contact">
-  <div class="section-head"><h2>We'd love to serve you</h2><p>Serving Ghaziabad / Ramnagar. Add your exact delivery pockets, timings and contact details here.</p><p><strong>Phone / WhatsApp:</strong> [Add your number]<br><strong>Delivery hours:</strong> [Add timings]</p></div>
-</section>
-</main>
-<footer>🍱 <strong>Mahi Tiffin Service</strong><br>Pure vegetarian • Ghar jaisa swaad<br><small>Starter website template — update the business name, phone number, menu, prices and payment link before publishing.</small></footer>
-<script>
-/* SETUP: Replace the empty string with your WhatsApp number, including country code.
-   Example format for India: 91 followed by your 10-digit mobile number. */
-const WHATSAPP_NUMBER = "";
-document.getElementById('orderForm').addEventListener('submit', function(e){
-  e.preventDefault();
-  const val = id => document.getElementById(id).value.trim();
-  const msg = `Hello! I would like to order a tiffin.%0AName: ${encodeURIComponent(val('customer'))}%0APhone: ${encodeURIComponent(val('phone'))}%0APlan: ${encodeURIComponent(val('plan'))}%0AMeal: ${encodeURIComponent(val('meal'))}%0AQuantity: ${encodeURIComponent(val('qty'))}%0AStart date: ${encodeURIComponent(val('date') || 'To confirm')}%0ADelivery address: ${encodeURIComponent(val('address'))}%0ANotes: ${encodeURIComponent(val('notes') || 'None')}`;
-  if(!WHATSAPP_NUMBER){alert('Website preview: add your WhatsApp number in the code (WHATSAPP_NUMBER) to activate ordering.');return;}
-  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`,'_blank');
-});
-</script>
-</body>
-</html>
+      <h3 class="menu-category">🍔 Quick Bites</h3>
+      <div class="cards">
+        <article class="card">
+          <div>
+            <h3>Red Sauce Pasta</h3>
+            <p>Tangy, spiced tomato herb pasta.</p>
+          </div>
+          <span class="price">₹100</span>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Sandwich Classic</h3>
+            <p>Freshly grilled veggie sandwich.</p>
+          </div>
+          <span class="price">₹70</span>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Cheesy Sandwich</h3>
+            <p>Grilled veggie sandwich loaded with cheese.</p>
+          </div>
+          <span class="price">₹100</span>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Veg Burger</h3>
+            <p>Crispy veggie patty burger with fresh toppings.</p>
+          </div>
+          <span class="price">₹60</span>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Cheese Burger</h3>
+            <p>Crispy veggie burger topped with a cheese slice.</p>
+          </div>
+          <span class="price">₹80</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="plans" class="band">
+      <div class="section-head">
+        <h2>Monthly Tiffin Subscriptions</h2>
+        <p>Hassle-free everyday meals delivered fresh</p>
+      </div>
+      <div class="cards">
+        <article class="card plan-card">
+          <div>
+            <h3>🗓️ Monthly Plan A (2 Meals / Day)</h3>
+            <p>Both Lunch and Dinner included every day for a full month.</p>
+          </div>
+          <span class="price">₹3,900 / Month</span>
+        </article>
+        <article class="card plan-card">
+          <div>
+            <h3>📅 Monthly Plan B (1 Meal / Day)</h3>
+            <p>Choice of either Lunch or Dinner every day for a full month.</p>
+          </div>
+          <span class="price">₹2,000 / Month</span>
+        </article>
+      </div>
+
+      <div class="guidelines">
+        <h3 style="margin-bottom: 0.5rem; color: #b45309;">📌 Order Guidelines</h3>
+        <ul>
+          <li>Please place your order at least <strong>1 hour in advance</strong>.</li>
+          <li><strong>Free delivery</strong> on orders above <strong>₹159</strong> (extra charge applies outside 2 km).</li>
+          <li>We also accept bulk food bookings for <strong>small parties & kitty parties</strong>!</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="order">
+      <div class="section-head">
+        <h2>Place Your Order</h2>
+        <p>Fill out your details below to send your order directly on WhatsApp.</p>
+      </div>
+      <form id="orderForm">
+        <div>
+          <label for="customer">Your name</label>
+          <input id="customer" required placeholder="Enter your name" />
+        </div>
+        <div>
+          <label for="phone">Your phone number</label>
+          <input id="phone" required inputmode="tel" placeholder="Your contact number" />
+        </div>
+        <div>
+          <label for="item">Select Item or Plan</label>
+          <select id="item">
+            <option>Complete Veg Thali (Sabzi, Dal, 4 Roti, Rice) - ₹70</option>
+            <option>Khichdi - ₹60</option>
+            <option>Daliya - ₹60</option>
+            <option>Maggie Classic - ₹60</option>
+            <option>Maggie Butter - ₹70</option>
+            <option>Maggie Cheese - ₹80</option>
+            <option>Red Sauce Pasta - ₹100</option>
+            <option>Sandwich Classic - ₹70</option>
+            <option>Cheesy Sandwich - ₹100</option>
+            <option>Veg Burger - ₹60</option>
+            <option>Cheese Burger - ₹80</option>
