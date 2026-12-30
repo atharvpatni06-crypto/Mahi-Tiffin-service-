@@ -451,8 +451,12 @@
         `*Quantity:* ${quantity}\n` +
         `*Address:* ${address}\n` +
         (notes ? `*Notes:* ${notes}\n` : ``);
-
       const whatsappUrl = `https://wa.me/919650434669?text=${encodeURIComponent(message)}`;
+
+      <p><strong>📞 Call Us:</strong> <a href="tel:+917982771233">+91 79827 71233</a></p>
+      <p><strong>💬 WhatsApp Orders:</strong> <a href="https://wa.me" target="_blank">+91 96504 34669</a></p>
+
+
 
       document.getElementById("orderStatus").textContent = "Opening WhatsApp to send your order...";
       window.open(whatsappUrl, "_blank");
