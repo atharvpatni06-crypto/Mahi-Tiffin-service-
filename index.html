@@ -305,3 +305,74 @@
             <option>Cheesy Sandwich - ₹100</option>
             <option>Veg Burger - ₹60</option>
             <option>Cheese Burger - ₹80</option>
+            <option>Monthly Plan A (2 Meals/Day) - ₹3,900/mo</option>
+            <option>Monthly Plan B (1 Meal/Day) - ₹2,000/mo</option>
+          </select>
+        </div>
+        <div>
+          <label for="quantity">Quantity</label>
+          <input id="quantity" type="number" min="1" value="1" required />
+        </div>
+        <div>
+          <label for="address">Delivery Address</label>
+          <textarea id="address" rows="3" required placeholder="House/Flat No., Street, Area (Ghaziabad / Ramnagar)"></textarea>
+        </div>
+        <div>
+          <label for="notes">Special Instructions (Optional)</label>
+          <input id="notes" placeholder="e.g., Less spicy, Lunch or Dinner, etc." />
+        </div>
+        <button class="btn primary" type="submit">Send Order on WhatsApp</button>
+      </form>
+      <p id="orderStatus" role="status" aria-live="polite" style="margin-top:0.8rem; font-weight:600; color:#15803d;"></p>
+    </section>
+
+    <section id="contact" class="band">
+      <div class="section-head">
+        <h2>Contact & Service Area</h2>
+        <p>Fresh pure veg meals delivered to your doorstep</p>
+      </div>
+      <div class="contact-card">
+        <p><strong>📍 Service Area:</strong> Ramnagar, Ghaziabad & nearby areas</p>
+        <p><strong>📞 Phone / WhatsApp:</strong> <a href="tel:+919650434669"></a>+91 96504 34669</p>
+        <p><strong>⏰ Order Timing:</strong> Please order at least 1 hour in advance</p>
+        <p><strong>🎉 Bulk Orders:</strong> Available for small parties & kitty parties</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Mahi Tiffin Service. Pure Veg Homemade Food.</p>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "919650434669";
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("orderForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById("customer").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const item = document.getElementById("item").value;
+      const quantity = document.getElementById("quantity").value;
+      const address = document.getElementById("address").value.trim();
+      const notes = document.getElementById("notes").value.trim();
+
+      const message =
+        `Hello Mahi Tiffin Service! I would like to place an order:\n\n` +
+        `*Name:* ${name}\n` +
+        `*Phone:* ${phone}\n` +
+        `*Item / Plan:* ${item}\n` +
+        `*Quantity:* ${quantity}\n` +
+        `*Address:* ${address}\n` +
+        (notes ? `*Notes:* ${notes}\n` : ``);
+
+      const whatsappUrl = `https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+      document.getElementById("orderStatus").textContent = "Opening WhatsApp to send your order...";
+      window.open(whatsappUrl, "_blank");
+    });
+  </script>
+</body>
+</html>
