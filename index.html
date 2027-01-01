@@ -405,6 +405,7 @@
       </form>
       <p id="orderStatus" role="status" aria-live="polite" style="margin-top:0.8rem; font-weight:600; color:#15803d;"></p>
     </section>
+<p id="totalAmountDisplay" style="font-weight: bold; font-size: 18px; color: #16a34a; margin: 10px 0;">Total Amount: ₹70</p>
 
     <section id="contact" class="band">
       <div class="section-head">
@@ -430,10 +431,29 @@
   <a href="tel:+917982771233" style="flex:1;background:#1d4ed8;color:#fff;text-align:center;padding:12px;text-decoration:none;font-weight:bold;">📞 Call Now</a>
   <a href="https://wa.me/919650434669" style="flex:1;background:#16a34a;color:#fff;text-align:center;padding:12px;text-decoration:none;font-weight:bold;">💬 WhatsApp Order</a>
 </div>
-  <script>
+      <script>
     const WHATSAPP_NUMBER = "919650434669";
-
     document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Function to calculate total price automatically
+    function updateTotalPrice() {
+      const itemText = document.getElementById("item").value;
+      const qty = parseInt(document.getElementById("quantity").value) || 1;
+      
+      // Extracts price after ₹ (e.g., ₹70, ₹90, ₹5,100)
+      const priceMatch = itemText.match(/₹\s*(\d+(?:,\d+)*)/);
+      const totalBox = document.getElementById("totalAmountDisplay");
+      
+      if (priceMatch && totalBox) {
+        const unitPrice = parseInt(priceMatch[1].replace(/,/g, ""));
+        const total = unitPrice * qty;
+        totalBox.textContent = "Total Amount: ₹" + total;
+      }
+    }
+
+    document.getElementById("item").addEventListener("change", updateTotalPrice);
+    document.getElementById("quantity").addEventListener("input", updateTotalPrice);
+    window.addEventListener("DOMContentLoaded", updateTotalPrice);
 
     document.getElementById("orderForm").addEventListener("submit", function (e) {
       e.preventDefault();
@@ -443,6 +463,7 @@
       const quantity = document.getElementById("quantity").value;
       const address = document.getElementById("address").value.trim();
       const notes = document.getElementById("notes").value.trim();
+      const totalText = document.getElementById("totalAmountDisplay") ? document.getElementById("totalAmountDisplay").textContent : "";
 
       const message =
         `Hello Mahi Tiffin Service! I would like to place an order:\n\n` +
@@ -450,12 +471,16 @@
         `*Phone:* ${phone}\n` +
         `*Item / Plan:* ${item}\n` +
         `*Quantity:* ${quantity}\n` +
+        (totalText ? `*${totalText}*\n` : ``) +
         `*Address:* ${address}\n` +
         (notes ? `*Notes:* ${notes}\n` : ``);
+
       const whatsappUrl = `https://wa.me/919650434669?text=${encodeURIComponent(message)}`;
       document.getElementById("orderStatus").textContent = "Opening WhatsApp to send your order...";
       window.open(whatsappUrl, "_blank");
     });
   </script>
+
+    
 </body>
 </html>
