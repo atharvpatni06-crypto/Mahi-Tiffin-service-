@@ -13,7 +13,6 @@
   "url": "https://atharvpatni06-crypto.github.io/Mahi-Tiffin-service-/"
 }
 </script>
-
   <style>
     :root {
       --primary: #d9534f;
@@ -147,24 +146,20 @@
   </style>
 </head>
 <body>
-
   <div class="offer-banner">
     🎉 Limited Time Offer: First 20 orders get FREE delivery + 10% discount!
   </div>
-
   <header>
     <h1>🍱 Mahi Tiffin Service</h1>
     <p class="tagline">Made with Love, Served with Hygiene! • Fresh, Delicious & Affordable</p>
     <a href="#order" class="cta-btn">Order Now on WhatsApp</a>
   </header>
-
   <main>
     <section id="menu">
       <div class="section-head">
         <h2>Our Menu</h2>
         <p>Pure vegetarian home-style meals, quick bites & snacks</p>
       </div>
-
       <h3 class="menu-category">⭐ Daily Specials</h3>
       <div class="cards">
         <article class="card">
@@ -194,7 +189,6 @@
           <span class="price">₹60</span>
         </article>
       </div>
-
       <h3 class="menu-category">🍜 Noodles</h3>
       <div class="cards">
         <article class="card">
@@ -219,44 +213,36 @@
           <span class="price">₹80</span>
         </article>
       </div>
-
       <h3 class="menu-category">🍔 Quick Bites</h3>
       <div class="cards">
         <!-- Pizza Menu Column / Section -->
 <div class="menu-column pizza-menu">
   <h2>🍕 Pure Veg Pizza</h2>
-  
   <div class="menu-item">
     <h3>Margherita Pizza</h3>
     <span class="price">₹100</span>
   </div>
-
   <div class="menu-item">
     <h3>Double Cheese Margherita Pizza</h3>
     <span class="price">₹140</span>
   </div>
-
   <div class="menu-item">
     <h3>Corn Pizza</h3>
     <span class="price">₹120</span>
   </div>
-
   <div class="menu-item">
     <h3>Onion Pizza</h3>
     <span class="price">₹120</span>
   </div>
-
   <div class="menu-item">
     <h3>Capsicum Pizza</h3>
     <span class="price">₹120</span>
   </div>
-
   <div class="menu-item">
     <h3>Tomato Pizza</h3>
     <span class="price">₹120</span>
   </div>
 </div>
-
         <article class="card">
           <div>
             <h3>Red Sauce Pasta</h3>
@@ -386,7 +372,6 @@
             <option>Monthly Plan B - Regular Thali (1 Meal/Day) - ₹2,000/mo</option>
             <option>Monthly Plan C - Full Thali (2 Meals/Day) - ₹5,100/mo</option>
             <option>Monthly Plan D - Full Thali (1 Meal/Day) - ₹2,600/mo</option>
-
           </select>
         </div>
         <div>
@@ -406,7 +391,6 @@
       <p id="orderStatus" role="status" aria-live="polite" style="margin-top:0.8rem; font-weight:600; color:#15803d;"></p>
     </section>
 <p id="totalAmountDisplay" style="font-weight: bold; font-size: 18px; color: #16a34a; margin: 10px 0;">Total Amount: ₹70</p>
-
     <section id="contact" class="band">
       <div class="section-head">
         <h2>Contact & Service Area</h2>
@@ -434,27 +418,22 @@
       <script>
     const WHATSAPP_NUMBER = "919650434669";
     document.getElementById("year").textContent = new Date().getFullYear();
-
     // Function to calculate total price automatically
     function updateTotalPrice() {
       const itemText = document.getElementById("item").value;
       const qty = parseInt(document.getElementById("quantity").value) || 1;
-      
       // Extracts price after ₹ (e.g., ₹70, ₹90, ₹5,100)
       const priceMatch = itemText.match(/₹\s*(\d+(?:,\d+)*)/);
-      const totalBox = document.getElementById("totalAmountDisplay");
-      
-      if (priceMatch && totalBox) {
+      const totalBox = document.getElementById("totalAmountDisplay") 
+     if (priceMatch && totalBox) {
         const unitPrice = parseInt(priceMatch[1].replace(/,/g, ""));
         const total = unitPrice * qty;
         totalBox.textContent = "Total Amount: ₹" + total;
       }
     }
-
     document.getElementById("item").addEventListener("change", updateTotalPrice);
     document.getElementById("quantity").addEventListener("input", updateTotalPrice);
     window.addEventListener("DOMContentLoaded", updateTotalPrice);
-
     document.getElementById("orderForm").addEventListener("submit", function (e) {
       e.preventDefault();
       const name = document.getElementById("customer").value.trim();
@@ -464,7 +443,6 @@
       const address = document.getElementById("address").value.trim();
       const notes = document.getElementById("notes").value.trim();
       const totalText = document.getElementById("totalAmountDisplay") ? document.getElementById("totalAmountDisplay").textContent : "";
-
       const message =
         `Hello Mahi Tiffin Service! I would like to place an order:\n\n` +
         `*Name:* ${name}\n` +
@@ -474,13 +452,10 @@
         (totalText ? `*${totalText}*\n` : ``) +
         `*Address:* ${address}\n` +
         (notes ? `*Notes:* ${notes}\n` : ``);
-
       const whatsappUrl = `https://wa.me/919650434669?text=${encodeURIComponent(message)}`;
       document.getElementById("orderStatus").textContent = "Opening WhatsApp to send your order...";
       window.open(whatsappUrl, "_blank");
     });
   </script>
-
-    
 </body>
 </html>
